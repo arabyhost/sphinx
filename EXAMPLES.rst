@@ -347,6 +347,7 @@ Documentation using Furo theme
 
 `Furo theme documentation <https://pradyunsg.me/furo/>`__
 
+* `dns-zone-check <https://arabyhost.com/docs/dns-zone-check/>`__
 * `Furo theme <https://pradyunsg.me/furo/>`__
 * `pytest <https://docs.pytest.org/>`__
 * `Python Packaging User Guide <https://packaging.python.org/>`__
